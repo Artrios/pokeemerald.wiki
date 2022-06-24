@@ -26,7 +26,8 @@ But because of how it was done here are a few things that should be noted:
 * Dragonite and Tyranitar have 10
 * The old Pokemon have variations of their movesets, new Pokemon have just the 1 (for now)
 * New Pokemon were added to trainer semi-automatically. I chose a similar old Pokemon for each new Pokemon, every trainer capable of using the old pokemon had the new Pokemon added to their roster. Eg. Every trainer with Caterpie now has Scatterbug too. Might make some changes to the rosters.
-
 * Finally, I am not a competitive player so it is probably far from balanced :)
 
+## DX
+Don't use this, use DX2 instead. I stopped working on this for a while and when I came back merging with master would've been too much work so I restarted instead.
 
