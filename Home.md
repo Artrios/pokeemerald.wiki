@@ -14,7 +14,7 @@ I basically copied the smogon Gen 6 movesets (sorry if you want later gens) and 
 I will be tweaking and improving it when I can. Any suggestions or pull requests are welcome.
 But because of how it was done here are a few things that should be noted:
 * The moveset chosen from smogon is the first moveset in the highest tier that Pokemon is in (without holding a mega stone).
-* Pokemon with no moveset had one chosen for it.
+* Pokemon with no moveset had one chosen for them.
 * Nearly every second new Pokemon added uses a Life Orb (I'll change some of them for diversity's sake).
 * Similarly pretty much every Pokemon in the Little Cup tier held an Eviolite. That has been removed and they're currently not holding anything.
 * The Battle Frontier has it's own tier system (kinda seperated out in [`include/constants/battle_frontier_mons.h`](https://github.com/Artrios/pokeemerald/blob/frontier_expansion/include/constants/battle_frontier_mons.h))
