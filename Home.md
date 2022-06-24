@@ -1,4 +1,4 @@
-Welcome to Artrios/paccy's pokeemerald fork wiki!
+Welcome, here's info on some of my pokeemerald branches.
 
 ## DX2 (to be renamed)
 This is the biggest branch I'm currently working on.
