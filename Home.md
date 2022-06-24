@@ -17,6 +17,10 @@ I will be tweaking and improving it when I can. Any suggestions or pull requests
 But because of how it was done here are a few things that should be noted:
 * The moveset chosen from smogon is the first moveset in the highest tier that Pokemon is in (without holding a mega stone).
 * Pokemon with no moveset had one chosen for them.
+* Some movesets use a specific Hidden Power type. I added new moves for these that are copies of Hidden Power with a different type because IVs cannot be set for these Pokemon. The type can be seen but only in the Battle Factory (since it's the only facility where you use Frontier Pokemon).
+* The moves Mimic, Sketch and Transform have been edited so they will use the regular Hidden Power instead. Metronome is banned from using them too.
+* The Anticipation ability will be triggered by them, have not looked into this yet.
+* Old Pokemons' movesets have not been altered except for a couple.
 * Nearly every second new Pokemon added uses a Life Orb (I'll change most of them for diversity's sake).
 * Similarly pretty much every Pokemon in the Little Cup tier held an Eviolite which has been removed and they're currently not holding anything.
 * The Battle Frontier has it's own tier system (kinda separated out in [`include/constants/battle_frontier_mons.h`](https://github.com/Artrios/pokeemerald/blob/frontier_expansion/include/constants/battle_frontier_mons.h))
