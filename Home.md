@@ -17,7 +17,7 @@ But because of how it was done here are a few things that should be noted:
 * Pokemon with no moveset had one chosen for it.
 * Nearly every second new Pokemon added uses a Life Orb (I'll change some of them for diversity's sake).
 * Similarly pretty much every Pokemon in the Little Cup tier held an Eviolite. That has been removed and they're currently not holding anything.
-* The Battle Frontier has it's own tier system (kinda seperated out in [include/constants/battle_frontier_mons.h](https://github.com/Artrios/pokeemerald/blob/frontier_expansion/include/constants/battle_frontier_mons.h))
+* The Battle Frontier has it's own tier system (kinda seperated out in [`include/constants/battle_frontier_mons.h`](https://github.com/Artrios/pokeemerald/blob/frontier_expansion/include/constants/battle_frontier_mons.h))
 * Weaker Pokemon have 1 entry
 * Pokemon a bit stronger have 2
 * Most last stage Pokemon have 4
