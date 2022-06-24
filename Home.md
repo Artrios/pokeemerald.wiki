@@ -10,7 +10,7 @@ It uses the RHH master branch as a base and a complete list of features added ca
 This branch uses the RHH master branch and modifies the Battle Frontier to have up to Gen 6 Pokemon.
 
 Doing everything manually is a lot of work so I automated some steps, so it is currently not perfect but I'm happy with it.
-I basically copied the smogon Gen 6 movesets (sorry if you want later gens) and converted them to the format in `[src/data/battle_frontier/battle_frontier_mons.h](https://github.com/Artrios/pokeemerald/blob/frontier_expansion/src/data/battle_frontier/battle_frontier_mons.h)` with a script.
+I basically copied the smogon Gen 6 movesets (sorry if you want later gens) and converted them to the format in [`src/data/battle_frontier/battle_frontier_mons.h`](https://github.com/Artrios/pokeemerald/blob/frontier_expansion/src/data/battle_frontier/battle_frontier_mons.h) with a script.
 I will be tweaking and improving it when I can. Any suggestions or pull requests are welcome.
 But because of how it was done here are a few things that should be noted:
 * The moveset chosen from smogon is the first moveset in the highest tier that Pokemon is in (without holding a mega stone).
